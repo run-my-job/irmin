@@ -1,11 +1,11 @@
 name: Git Checks
 
 on:
-  pull_request:
+  pull_request: null
 
 jobs:
   block-fixup:
-    runs-on: ubuntu-latest
+    runs-on: puzl-ubuntu-latest
 
     steps:
       - uses: actions/checkout@v4
